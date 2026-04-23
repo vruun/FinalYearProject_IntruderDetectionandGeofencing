@@ -1,0 +1,8 @@
+opencv-python==4.12.0.88
+mediapipe==0.10.14
+ultralytics==8.3.240
+scikit-learn==1.8.0
+numpy>=1.23.0
+torch>=2.0.0
+torchvision>=0.15.0
+flask>=3.0.0

@@ -1,0 +1,2 @@
+1. make sure to have python version 3.11.9 (or anyuthing from 3.9 to 3.11.x) and switch idle to that version
+2. to install the stuff,do pip install -r requirements.txt to install everything needed after this
